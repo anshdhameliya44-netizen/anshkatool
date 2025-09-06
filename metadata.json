@@ -1,0 +1,5 @@
+{
+  "name": "React Video Splitter",
+  "description": "A web-based tool to upload, preview, and split videos into multiple clips. Users can select time frames and download the resulting clips individually or as a zip file.",
+  "requestFramePermissions": []
+}
